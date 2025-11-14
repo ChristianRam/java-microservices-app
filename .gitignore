@@ -1,4 +1,4 @@
-echo "target/
+target/
 *.log
 .DS_Store
-.idea/" > .gitignore
+.idea/
